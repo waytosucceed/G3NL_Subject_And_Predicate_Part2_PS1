@@ -1,0 +1,175 @@
+{
+  "heading": "Subject And Predicate: Complete and Compound",
+  "topics": [
+    {
+      "heading": "Subject And Predicate: Complete and Compound",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the simple subject?<br>Some ants were carrying food back to the nest.",
+    "options": [{ "text": "Some ants" }, { "text": "ants" }, { "text": "were carrying" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the complete subject.<br>The baker with the white apron baked a fresh pie.",
+    "options": [{ "text": "baked a fresh pie" }, { "text": "The baker with the white apron" }, { "text": "The baker" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the complete predicate.<br>The rabbit hid behind the bush.",
+    "options": [{ "text": "hid" }, { "text": "The rabbit" }, { "text": "hid behind the bush" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence has a compound subject?",
+    "options": [
+      { "text": "The sun shines brightly." },
+      { "text": "Birds and bees fly around the garden." },
+      { "text": "He smiled and waved." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "What is the compound subject in: 'Either Mom or Dad will pick you up.'?",
+    "options": [{ "text": "Mom and pick" }, { "text": "Either and Dad" }, { "text": "Mom or Dad" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the complete predicate.<br>Our team won the final match of the season.",
+    "options": [{ "text": "won" }, { "text": "won the final match of the season" }, { "text": "Our team" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "What is the complete subject?<br>The girls with bright ribbons won the race.",
+    "options": [{ "text": "girls" }, { "text": "The girls with bright ribbons" }, { "text": "won the race" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the simple subject?<br>Many birds flew across the sky.",
+    "options": [{ "text": "birds" }, { "text": "Many birds" }, { "text": "flew" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the compound predicate in: 'The chef chopped vegetables and stirred the soup.'?",
+    "options": [{ "text": "chopped and vegetables" }, { "text": "stirred and soup" }, { "text": "chopped and stirred" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Which sentence has a compound predicate?",
+    "options": [
+      { "text": "The sun rose early." },
+      { "text": "The children ran and jumped in the park." },
+      { "text": "Dogs and cats are pets." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>The kangaroo __________.",
+    "options": [{ "text": "grass" }, { "text": "hopped across" }, { "text": "hopped across the dry grass" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>My little sister __________.",
+    "options": [{ "text": "danced in the living room" }, { "text": "living room" }, { "text": "danced in" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>The old bus __________.",
+    "options": [{ "text": "front of the school" }, { "text": "stopped" }, { "text": "stopped in front of the school" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>Our class __________.",
+    "options": [{ "text": "went on a trip to the zoo" }, { "text": "went" }, { "text": "to the zoo" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>The curious puppy __________.",
+    "options": [{ "text": "every corner" }, { "text": "sniffed every corner of the room" }, { "text": "sniffed every" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>The train __________.",
+    "options": [{ "text": "station" }, { "text": "arrived late" }, { "text": "arrived late at the station" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct complete predicate to complete each sentence.<br>The colourful birds __________.",
+    "options": [{ "text": "flew" }, { "text": "flew high into" }, { "text": "flew high into the sky" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "In the sentence 'Behind the bushes, a squirrel gathered acorns,' the simple subject is:",
+    "options": [{ "text": "Behind the bushes" }, { "text": "squirrel" }, { "text": "gathered acorns" }, { "text": "bushes" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "In 'Maya baked cookies for us', the simple subject is:",
+    "options": [{ "text": "cookies" }, { "text": "baked" }, { "text": "Maya" }, { "text": "us" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which sentence has both a compound subject and a compound predicate?",
+    "options": [
+      { "text": "The dog barked and growled." },
+      { "text": "Sarah and Emma baked cookies and ate them." },
+      { "text": "The car stopped suddenly." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does 'fluttering' mean in this sentence?<br>'The beautiful butterflies were fluttering around the fragrant flowers in the garden.'",
+    "options": [
+      { "text": "Flying in a straight line quickly" },
+      { "text": "Waving lightly and rapidly, like wings" },
+      { "text": "Crawling slowly on the ground" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence uses 'scattered' correctly?",
+    "options": [
+      { "text": "She scattered the books neatly on the shelf." },
+      { "text": "He scattered the juice into a single glass." },
+      { "text": "The wind scattered the leaves all over the yard." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "What does 'pecked' mean in this sentence?<br>'The chickens pecked at the seeds on the ground.'",
+    "options": [
+      { "text": "Swallowed whole without chewing" },
+      { "text": "Quickly bit or picked at something with a beak" },
+      { "text": "Buried deep underground" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
